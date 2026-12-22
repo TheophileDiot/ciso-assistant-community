@@ -1,0 +1,77 @@
+config/README.md
+  s_ac7ca7072c5567::t_4a11061bf7afe6 16
+  s_ac7ca7072c5567::t_1f103d7a329772 14-15,17
+  s_13040a745b1272::t_8ac9e9162d7b30 18-21
+config/.gitignore
+  s_b8812e42a30e5a::t_d07ee355ea2e35 6
+config/docker-compose.sh
+  s_13040a745b1272::t_f0964206e7e299 107-135
+config/make_config.py
+  s_e6f23bd493019e::t_a10bfdfa21ca92 5,7-10,12-43,270,297-313,333-671,684-708
+config/templates/docker-compose-postgresql-bunkerweb.yml.j2
+  s_85e5abd29000cc::t_b2f4ed1493d4c2 229,245,252-264,267-269,285-286,311
+config/templates/docker-compose-sqlite-bunkerweb.yml.j2
+  s_85e5abd29000cc::t_ceb03d280756be 194,210,217-229,232-234,250-251,273
+product-docs/installation/podman.md
+  s_391586a53d40be::t_26d2a329e4228a 115
+product-docs/installation/vps.md
+  s_391586a53d40be::t_901f8e04320ca6 70
+product-docs/integrations/mcp-oauth.md
+  s_85e5abd29000cc::t_11055324f91388 123-127,144-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "63fe9ceab4cdd05a4b740dac9b95da416f02a5cd",
+  "prompts": {},
+  "sessions": {
+    "s_13040a745b1272": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2d21c4f7-54ac-454f-b1a9-c8fa027cb683",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "TheophileDiot <tdiot@bunkerity.com>"
+    },
+    "s_391586a53d40be": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc4910e5-6a00-4ee9-8c57-c82ec97ac150",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "TheophileDiot <tdiot@bunkerity.com>"
+    },
+    "s_85e5abd29000cc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "43604221-2a8b-41cd-8365-6cf76a84de73",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "TheophileDiot <tdiot@bunkerity.com>"
+    },
+    "s_ac7ca7072c5567": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "111ddda9-df6b-4ca7-a970-2b2ba06dd6bc",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "TheophileDiot <tdiot@bunkerity.com>"
+    },
+    "s_b8812e42a30e5a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9d3d0a9b-9dd3-40f7-affe-9f3b81ffb038",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "TheophileDiot <tdiot@bunkerity.com>"
+    },
+    "s_e6f23bd493019e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f729bbe7-5964-4df1-9e89-1675f576c74e",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "TheophileDiot <tdiot@bunkerity.com>"
+    }
+  }
+}
